@@ -1,0 +1,81 @@
+{
+ "duration_s": 66.803,
+ "flash": [
+  170,
+  174
+ ],
+ "fps": 30,
+ "note": "1 hook ghost ship rats deck, 2 Antarctic cruise icebergs, 3 seized St John's dock, 4 scrap tow tug, 5 towline parted storm, 6 drift oil rig, 7 luckily/unluckily cut loose, 8 alone Atlantic, 9 spotted Ireland lighthouse, 10 beacon sinking, 11 trolley analogy, 12 tabloid rats debunked, 13 wreck never found golden, 14 callback golden drift away",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 170
+  },
+  {
+   "id": 2,
+   "a": 170,
+   "b": 388
+  },
+  {
+   "id": 3,
+   "a": 388,
+   "b": 555
+  },
+  {
+   "id": 4,
+   "a": 555,
+   "b": 693
+  },
+  {
+   "id": 5,
+   "a": 693,
+   "b": 862
+  },
+  {
+   "id": 6,
+   "a": 862,
+   "b": 952
+  },
+  {
+   "id": 7,
+   "a": 952,
+   "b": 1103
+  },
+  {
+   "id": 8,
+   "a": 1103,
+   "b": 1250
+  },
+  {
+   "id": 9,
+   "a": 1250,
+   "b": 1371
+  },
+  {
+   "id": 10,
+   "a": 1371,
+   "b": 1511
+  },
+  {
+   "id": 11,
+   "a": 1511,
+   "b": 1631
+  },
+  {
+   "id": 12,
+   "a": 1631,
+   "b": 1802
+  },
+  {
+   "id": 13,
+   "a": 1802,
+   "b": 1856
+  },
+  {
+   "id": 14,
+   "a": 1856,
+   "b": 2004
+  }
+ ]
+}

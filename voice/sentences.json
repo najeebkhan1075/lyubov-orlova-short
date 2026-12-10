@@ -1,0 +1,140 @@
+{
+ "full_duration": 66.802625,
+ "sentence_sum_raw": 77.237416,
+ "scale": 0.8648997915725198,
+ "sentences": [
+  {
+   "sentence": "In twenty thirteen, an empty cruise ship escaped its tow, drifted across the Atlantic, and headlines filled it with cannibal rats.",
+   "start": 0.0,
+   "end": 5.678,
+   "duration": 5.678,
+   "words": 21
+  },
+  {
+   "sentence": "Built in Yugoslavia in nineteen seventy-six and named for a Soviet film star, the ice-strengthened Lyubov Orlova carried passengers to Antarctica and the Arctic.",
+   "start": 5.678,
+   "end": 12.919,
+   "duration": 7.241,
+   "words": 24
+  },
+  {
+   "sentence": "In twenty ten, she was seized in Saint John's, Newfoundland, over unpaid debts, while fifty-one crew had waited five months for wages.",
+   "start": 12.919,
+   "end": 18.495,
+   "duration": 5.576,
+   "words": 22
+  },
+  {
+   "sentence": "After two years in harbour, she was sold for scrap, and a tug began towing her toward the Dominican Republic.",
+   "start": 18.495,
+   "end": 23.096,
+   "duration": 4.602,
+   "words": 20
+  },
+  {
+   "sentence": "The next day, the towline parted in thirty-five-kilometre winds and three-metre waves.",
+   "start": 23.096,
+   "end": 26.801,
+   "duration": 3.705,
+   "words": 12
+  },
+  {
+   "sentence": "Reconnecting proved impossible.",
+   "start": 26.801,
+   "end": 28.738,
+   "duration": 1.937,
+   "words": 3
+  },
+  {
+   "sentence": "The empty ship drifted east, threatening offshore oil operations.",
+   "start": 28.738,
+   "end": 31.725,
+   "duration": 2.987,
+   "words": 9
+  },
+  {
+   "sentence": "Luckily, another vessel regained control.",
+   "start": 31.725,
+   "end": 33.79,
+   "duration": 2.065,
+   "words": 5
+  },
+  {
+   "sentence": "Unluckily, in international waters, Canada cut her loose for safety.",
+   "start": 33.79,
+   "end": 36.777,
+   "duration": 2.987,
+   "words": 10
+  },
+  {
+   "sentence": "By February fourth, she was two hundred and fifty nautical miles from Saint John's, drifting northeast with nobody steering.",
+   "start": 36.777,
+   "end": 41.66,
+   "duration": 4.884,
+   "words": 19
+  },
+  {
+   "sentence": "Weeks later, she was spotted thirteen hundred nautical miles from Ireland, and smaller vessels were warned.",
+   "start": 41.66,
+   "end": 45.698,
+   "duration": 4.038,
+   "words": 16
+  },
+  {
+   "sentence": "Then her emergency beacon signalled.",
+   "start": 45.698,
+   "end": 47.455,
+   "duration": 1.757,
+   "words": 5
+  },
+  {
+   "sentence": "It wakes in water, so experts believed she had probably sunk.",
+   "start": 47.455,
+   "end": 50.366,
+   "duration": 2.91,
+   "words": 11
+  },
+  {
+   "sentence": "Like a shopping trolley with no hands on it, wind and currents chose every turn.",
+   "start": 50.366,
+   "end": 54.352,
+   "duration": 3.987,
+   "words": 15
+  },
+  {
+   "sentence": "Yet tabloids later imagined cannibal rats sailing toward Britain.",
+   "start": 54.352,
+   "end": 57.442,
+   "duration": 3.09,
+   "words": 9
+  },
+  {
+   "sentence": "That rumour was debunked, and no ship appeared.",
+   "start": 57.442,
+   "end": 60.07,
+   "duration": 2.628,
+   "words": 8
+  },
+  {
+   "sentence": "Her wreck has still never been found.",
+   "start": 60.07,
+   "end": 61.879,
+   "duration": 1.808,
+   "words": 7
+  },
+  {
+   "sentence": "So her scariest passengers were probably invented.",
+   "start": 61.879,
+   "end": 64.174,
+   "duration": 2.295,
+   "words": 7
+  },
+  {
+   "sentence": "The real mystery was an empty ship nobody could hold.",
+   "start": 64.174,
+   "end": 66.803,
+   "duration": 2.628,
+   "words": 10
+  }
+ ]
+}
